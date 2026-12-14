@@ -1,0 +1,4 @@
+LogFileName=HW4Output.txt
+DataFileName=vehiclesHW4.txt
+Delimiter=,
+Stage=development
